@@ -33,6 +33,10 @@ Ana María Valencia Londoño · Diciembre de 2026
 | 9 | `scripts/validacion_areas.py`, `validacion_bym.R`, `comparar_validacion.py` | Validación cruzada espacial |
 | 10 | `scripts/analisis_final_represamiento.py` y `bym_depurado.R` | Modelos en secuencia con depuración de variables, llegada al cauce y cuencas candidatas |
 | 11 | `scripts/mapa_potencial_represamiento.py` | Mapa de cuencas con potencial de represamiento |
+| 12 | `scripts/salidas_modelos.py` y `bym_output.R` | Salida completa (coeficientes, errores, z, p) de cada modelo depurado |
+| 13 | `scripts/interpretacion_covariables.py` | Densidad de eventos y llegada al cauce por rangos de cada covariable |
+| 14 | `scripts/validacion_bym_depurado.R` y `validacion_depurados.py` | Validación cruzada de los modelos depurados frente a los completos |
+| 15 | `scripts/robustez_llegada.py` | Comprueba si el ancho del valle influye en la llegada al cauce |
 
 Los demás scripts son análisis complementarios (proceso gaussiano, MGWR, ceros inflados, estaciones del IDEAM) y mapas.
 

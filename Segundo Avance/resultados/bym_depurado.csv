@@ -1,0 +1,10 @@
+modelo,variable,RR,IC95_inf,IC95_sup,DIC
+BYM depurado,Pct_conect,1.309,1.208,1.421,6835.3
+BYM depurado,Z_media_m,1.668,1.478,1.874,6835.3
+BYM depurado,Lluvia_media_anual_mm,1.086,0.916,1.291,6835.3
+BYM depurado,Geo_Ignea,0.843,0.723,1.004,6835.3
+BYM depurado + log Vf,Pct_conect,1.234,1.126,1.359,6826.2
+BYM depurado + log Vf,Z_media_m,1.633,1.461,1.853,6826.2
+BYM depurado + log Vf,Lluvia_media_anual_mm,1.073,0.904,1.286,6826.2
+BYM depurado + log Vf,Geo_Ignea,0.861,0.732,1.017,6826.2
+BYM depurado + log Vf,log_Vf,0.864,0.781,0.954,6826.2

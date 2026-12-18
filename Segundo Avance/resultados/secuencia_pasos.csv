@@ -1,0 +1,5 @@
+modelo,n_variables,criterio,moran_residuos
+1. Logística (puntos),13,AUC bloques 0.73,
+2. Binomial negativa,10,AIC 8225 (completo 8228),0.2352049958640488
+3. SAR,6,AIC 5271 (completo 5270); ρ = 0.51,-0.013066542096335282
+4. SDM,4,AIC 5274 (completo 5248); ρ = 0.51,-0.012476124351891897

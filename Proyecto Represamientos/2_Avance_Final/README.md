@@ -10,15 +10,17 @@ Ana María Valencia Londoño · Diciembre de 2026
 
 | Carpeta | Qué tiene |
 |---|---|
-| `presentacion/` | Diapositivas de la exposición (PDF) |
-| `notebooks/` | Análisis completo, con resultados y figuras |
-| `datos/` | Eventos, cuencas y entradas de los modelos |
-| `scripts/` | Modelos en R, validaciones, análisis finales y mapas |
-| `scripts/generadores/` | Código que arma los notebooks y funciones comunes (`comun_nb.py`) |
-| `figuras/` | Mapas individuales |
-| `resultados/` | Tablas resumen de los modelos |
+| [`articulo/`](articulo) | Artículo final (PDF) |
+| [`presentacion/`](presentacion) | Diapositivas de la exposición (PDF) |
+| [`datos/`](datos) | Eventos, cuencas y entradas de los modelos |
+| [`codigos/notebooks/`](codigos/notebooks) | Análisis completo, con resultados y figuras |
+| [`codigos/scripts/`](codigos/scripts) | Modelos en R, validaciones, análisis finales y mapas; en `generadores/`, el código que arma los notebooks |
+| [`codigos/figuras/`](codigos/figuras) | Mapas y figuras individuales |
+| [`codigos/resultados/`](codigos/resultados) | Tablas resumen de los modelos |
 
 ## Orden de los análisis
+
+Las rutas parten de la carpeta `codigos/`.
 
 | Paso | Archivo | Qué hace |
 |---|---|---|
@@ -44,7 +46,7 @@ Los demás scripts son análisis complementarios (proceso gaussiano, MGWR, ceros
 
 ## Datos
 
-Los datos de entrada de los modelos están en `datos/` (ver su README): eventos como puntos, cuencas con sus variables, vecindad y particiones. Los polígonos originales del inventario no se incluyen porque hacen parte de una tesis en curso. Los scripts leen de `D:\Maestria\Avance2`; para correrlos en otro equipo hay que cambiar esa ruta. Las capas públicas de la zona están en `Primer Avance/`.
+Los datos de entrada de los modelos están en `datos/` (ver su README): eventos como puntos, cuencas con sus variables, vecindad y particiones. Los polígonos originales del inventario no se incluyen porque hacen parte de una tesis en curso. Los scripts leen de `D:\Maestria\Avance2`; para correrlos en otro equipo hay que cambiar esa ruta. Las capas públicas de la zona están en [`1_Primer_Avance/`](../1_Primer_Avance).
 
 ## Programas
 

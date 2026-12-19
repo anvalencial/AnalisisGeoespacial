@@ -1,0 +1,12 @@
+Pct_conect
+log_Vf
+Z_media_m
+Integral_Hipsometrica
+Densidad_Drenaje_Dd
+Curv_Plano_media
+Lluvia_media_anual_mm
+Anomalia_lluvia_pct
+Dist_falla_km
+Dens_vias
+Geo_Ignea
+Geo_Metamorfica

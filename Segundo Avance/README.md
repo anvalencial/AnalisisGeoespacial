@@ -12,6 +12,7 @@ Ana María Valencia Londoño · Diciembre de 2026
 |---|---|
 | `presentacion/` | Diapositivas de la exposición (PDF) |
 | `notebooks/` | Análisis completo, con resultados y figuras |
+| `datos/` | Eventos, cuencas y entradas de los modelos |
 | `scripts/` | Modelos en R, validaciones, análisis finales y mapas |
 | `scripts/generadores/` | Código que arma los notebooks y funciones comunes (`comun_nb.py`) |
 | `figuras/` | Mapas individuales |
@@ -43,7 +44,7 @@ Los demás scripts son análisis complementarios (proceso gaussiano, MGWR, ceros
 
 ## Datos
 
-El inventario 2025–2026 y las capas de las cuencas no se incluyen porque hacen parte de una tesis en curso. Los scripts los leen de `D:\Maestria\Avance2`; para correrlos en otro equipo hay que cambiar esa ruta. Los datos públicos de la zona están en `Primer Avance/`.
+Los datos de entrada de los modelos están en `datos/` (ver su README): eventos como puntos, cuencas con sus variables, vecindad y particiones. Los polígonos originales del inventario no se incluyen porque hacen parte de una tesis en curso. Los scripts leen de `D:\Maestria\Avance2`; para correrlos en otro equipo hay que cambiar esa ruta. Las capas públicas de la zona están en `Primer Avance/`.
 
 ## Programas
 

@@ -1,4 +1,4 @@
-"""Carga las capas base del Segundo Avance en Avance2.gdb.
+"""Carga las capas base del Avance Final en Avance2.gdb.
 
 Cada paso es la misma herramienta que se usaría desde ArcGIS Pro:
 1. Project: inventario MenM_2025_2026 (polígonos, EPSG:9377) -> UTM 19N (EPSG:32619).

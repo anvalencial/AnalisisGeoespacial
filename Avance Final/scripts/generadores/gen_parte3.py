@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, CARGA, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Patrón de puntos (parte 3): focos y heterogeneidad
+# Avance Final · Patrón de puntos (parte 3): focos y heterogeneidad
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 1. **DBSCAN:** focos densos con forma libre; los eventos aislados quedan como ruido.

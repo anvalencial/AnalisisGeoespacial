@@ -42,7 +42,7 @@ doc.saveACopy(MXD)
 del doc
 doc = arcpy.mapping.MapDocument(MXD)
 df = arcpy.mapping.ListDataFrames(doc)[0]
-df.name = u"Segundo avance"
+df.name = u"Avance final"
 df.spatialReference = arcpy.SpatialReference(32619)
 for capa in arcpy.mapping.ListLayers(doc, "", df):
     arcpy.mapping.RemoveLayer(df, capa)
@@ -63,6 +63,6 @@ for tif, nombre, vis in RASTERES:
 zona = arcpy.mapping.ListLayers(doc, u"Base · Zona de estudio", df)[0]
 df.extent = zona.getExtent()
 doc.relativePaths = True
-doc.title = u"Mapas del segundo avance: movimientos en masa y represamientos"
+doc.title = u"Mapas del avance final: movimientos en masa y represamientos"
 doc.save()
 print("mxd ok " + MXD + " capas: " + str(len(arcpy.mapping.ListLayers(doc, "", df))))

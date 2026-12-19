@@ -1,4 +1,4 @@
-# Proyecto de QGIS con todas las capas de los mapas del segundo avance, agrupadas por parte del curso
+# Proyecto de QGIS con todas las capas de los mapas del avance final, agrupadas por parte del curso
 # (Base, Puntos, Áreas, Superficies) y ya simbolizadas con las clases de los mapas.
 # Se corre con el Python de QGIS:  "C:\Program Files\QGIS 3.42.1\bin\python-qgis.bat" proyecto_mapas_qgis.py
 # Resultado: proyecto_mapas/Mapas_segundo_avance.qgz (rutas relativas: la carpeta se puede mover entera).
@@ -15,7 +15,7 @@ app = QgsApplication([], False); app.initQgis()
 P = r"D:\Maestria\Avance2\proyecto_mapas"
 GDB = os.path.join(P, "Mapas_segundo_avance.gdb"); RAS = os.path.join(P, "raster")
 pr = QgsProject.instance(); pr.setCrs(QgsCoordinateReferenceSystem("EPSG:32619"))
-pr.setTitle("Mapas del segundo avance: movimientos en masa y represamientos")
+pr.setTitle("Mapas del avance final: movimientos en masa y represamientos")
 raiz = pr.layerTreeRoot()
 grupos = {g: raiz.addGroup(g) for g in ["Base", "Puntos", "Áreas", "Superficies", "Rásteres de fondo"]}
 

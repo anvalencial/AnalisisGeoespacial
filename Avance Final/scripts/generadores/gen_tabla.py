@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Tabla de cuencas (insumo del análisis de áreas)
+# Avance Final · Tabla de cuencas (insumo del análisis de áreas)
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 Se arma **una fila por cuenca** (2 444 cuencas conectadas y torrenciales) con:

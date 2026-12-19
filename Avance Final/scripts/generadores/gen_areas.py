@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Análisis de áreas
+# Avance Final · Análisis de áreas
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 **Unidades:** 2 444 cuencas conectadas y torrenciales. **Respuesta:** número de movimientos en masa por cuenca (`n_mm`), con el área como exposición. Tabla armada en `04_tabla_cuencas.ipynb`.

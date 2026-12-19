@@ -1,6 +1,6 @@
 # ¿Dónde puede un deslizamiento represar un río?
 
-Segundo avance y entrega final del curso Análisis Geoespacial (Universidad Nacional de Colombia, sede Medellín).
+Avance final del curso Análisis Geoespacial (Universidad Nacional de Colombia, sede Medellín).
 Ana María Valencia Londoño · Diciembre de 2026
 
 **Datos:** 12 969 movimientos en masa de 2025–2026 en 70 737 km² del norte de los Andes colombianos y 2 444 cuencas conectadas y torrenciales.

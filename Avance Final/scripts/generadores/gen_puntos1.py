@@ -7,7 +7,7 @@ md = lambda s: C.append(nbf.v4.new_markdown_cell(s.strip()))
 code = lambda s: C.append(nbf.v4.new_code_cell(s.strip()))
 
 md(r"""
-# Segundo Avance · Patrón de puntos (parte 1)
+# Avance Final · Patrón de puntos (parte 1)
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 **Eventos:** inventario `MenM_2025_2026` (polígonos fotointerpretados, 2025–2026), convertidos a un punto interior por polígono.

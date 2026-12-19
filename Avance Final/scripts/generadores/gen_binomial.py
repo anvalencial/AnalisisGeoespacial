@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Modelo binomial de puntos
+# Avance Final · Modelo binomial de puntos
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 El análisis de patrones (partes 1 a 3) mostró **dónde** se agrupan los movimientos en masa. Este notebook pregunta **por qué ahí**: compara los sitios con evento (**presencias**) contra sitios sin evento (**ausencias**) con una **regresión logística** (GLM binomial).

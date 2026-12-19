@@ -1,4 +1,4 @@
-# Cuatro análisis adicionales del segundo avance:
+# Cuatro análisis adicionales del avance final:
 #   x01 clustering jerárquico de los eventos (dendrograma + mapa, comparado con K-means)
 #   x02 puntos marcados: ¿los eventos que "llegan al cauce" se agrupan más que el resto? (L con etiquetado al azar)
 #   x03 DBSCAN con una marca (lluvia media de la cuenca) además de x, y

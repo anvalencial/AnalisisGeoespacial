@@ -1,4 +1,4 @@
-# Datos del segundo avance
+# Datos del avance final
 
 Ana María Valencia Londoño. Todas las capas están en WGS 84 / UTM 19N (EPSG:32619).
 

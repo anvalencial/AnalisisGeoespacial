@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Patrón de puntos (parte 1): visualización y centrografía
+# Avance Final · Patrón de puntos (parte 1): visualización y centrografía
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 **Eventos:** inventario `MenM_2025_2026` (polígonos fotointerpretados, 2025–2026), convertidos a un punto interior por polígono.

@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · CAR, heterogeneidad y GWR
+# Avance Final · CAR, heterogeneidad y GWR
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 Completa la Parte III del libro después de SAR (notebook 05):

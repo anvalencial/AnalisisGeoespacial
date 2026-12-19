@@ -1,4 +1,4 @@
-# Gráficas individuales: vuelve a ejecutar los notebooks del segundo avance en una COPIA aparte
+# Gráficas individuales: vuelve a ejecutar los notebooks del avance final en una COPIA aparte
 # (no toca salidas/ ni figuras/) y, cada vez que un notebook guarda una figura, guarda además cada
 # gráfica (cada eje que no es un mapa) como archivo propio en PNG y en SVG editable.
 #   python graficas_individuales.py [01 02 ...]   ->  figuras/graficas_individuales/<parte>/<figura>_<letra>.png/.svg

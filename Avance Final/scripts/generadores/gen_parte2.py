@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, CARGA, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Patrón de puntos (parte 2): ¿aleatorio o agrupado?
+# Avance Final · Patrón de puntos (parte 2): ¿aleatorio o agrupado?
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 Hipótesis nula de todo el notebook: **aleatoriedad espacial completa (CSR)**, es decir, los eventos caen con igual probabilidad en cualquier parte de la ventana.

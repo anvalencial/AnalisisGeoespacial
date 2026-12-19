@@ -2,7 +2,7 @@ import sys
 from comun_nb import SETUP, nuevo, guardar
 
 nb, C, md, code = nuevo(r"""
-# Segundo Avance · Superficies (Parte IV)
+# Avance Final · Superficies (Parte IV)
 **¿Dónde puede un deslizamiento represar un río?** · Ana María Valencia Londoño · Análisis Geoespacial
 
 Las partes II y III trataron los eventos como **puntos** y como **conteos por cuenca**. La Parte IV trata variables que existen en **todo el espacio** (superficies o campos continuos) pero que solo se conocen en algunos sitios. Este notebook sigue el capítulo 14 del libro (**Kriging**) con la anomalía de lluvia 2025–2026, el detonante de los eventos:

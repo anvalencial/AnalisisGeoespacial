@@ -37,6 +37,7 @@ Ana María Valencia Londoño · Diciembre de 2026
 | 13 | `scripts/interpretacion_covariables.py` | Densidad de eventos y llegada al cauce por rangos de cada covariable |
 | 14 | `scripts/validacion_bym_depurado.R` y `validacion_depurados.py` | Validación cruzada de los modelos depurados frente a los completos |
 | 15 | `scripts/robustez_llegada.py` | Comprueba si el ancho del valle influye en la llegada al cauce |
+| 16 | `scripts/figuras_articulo.py` | Figuras de síntesis del artículo: recorrido de cada variable, residuos, validación y regiones |
 
 Los demás scripts son análisis complementarios (proceso gaussiano, MGWR, ceros inflados, estaciones del IDEAM) y mapas.
 
